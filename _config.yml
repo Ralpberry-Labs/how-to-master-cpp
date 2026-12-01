@@ -1,0 +1,6 @@
+title: "How to Master C++: The Complete 2027 Roadmap"
+description: "How to master C++ in 2027: a free step-by-step roadmap from basics to modern C++20/23, templates, concurrency, performance and C++26, with the best free and paid books, courses, tools, projects and FAQs."
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
